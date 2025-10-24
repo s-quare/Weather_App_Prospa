@@ -1,0 +1,121 @@
+#root {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  font-family: 'Inter', Helvetica, sans-serif;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+* {
+  box-sizing: border-box;
+  transition: all linear 0.3s;
+}
+
+
+.monospace {
+  font-family: monospace;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.italics {
+  font-style: italic;
+}
+
+.f-14 {
+  font-size: 14px;
+}
+
+.f-12 {
+  font-size: 12px;
+}
+
+.f-10 {
+  font-size: 10px;
+}
+
+.f-20 {
+  font-size: 20px;
+}
+
+.text-gray {
+  color: silver
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.notification {
+  transition: 1s;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 95%;
+  max-width: 500px;
+  margin: 70px auto;
+  color: black;
+  display: none;
+  opacity: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: black;
+}
+
+
+.parentDiv {
+  height: 100dvh;
+  width: 100%;
+  background: center/cover no-repeat;
+
+  display: flex;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  .mainBody,
+  .inputPanel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    overflow-y: scroll;
+    scroll-snap-align: center;
+    scrollbar-width: none;
+  }
+}
+
+.parentCard {
+  max-width: 600px;
+  margin: 0 auto;
+
+  grid-template-columns: repeat(2, 1fr);
+  padding: 10px 7.5%;
+  gap: 30px 15%;
+
+  .infoCard {
+    box-shadow: -1.5px 0 5px rgba(20, 41, 41, 0.808);
+    border-right: 2px solid gray;
+    border-radius: 15px;
+    background: linear-gradient(to right, rgba(27, 36, 37, 0.8), rgb(27, 36, 37), rgb(27, 36, 37));
+  }
+}
+
+#panel-clicker:hover {
+  width: 12px !important;
+  border-radius: 30px 0 0 30px !important;
+}
+
+.historyCard  {
+  border-radius: 10px;
+  background-color: rgb(20, 27, 27);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px
+}
